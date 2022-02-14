@@ -2,8 +2,8 @@ Welcome to the QR-Rangers wiki!
 
 **Project Part 2 Deliverables**
 
-[User Stories](https://docs.google.com/document/d/1AFAteG9ASxzCZv2UnowO5-4r9QR2p5JoyxaOe3-Fx8w/edit?usp=sharing)
+[User Stories](https://github.com/CMPUT301W22T10/QR-Rangers/files/8064054/User.Stories.pdf)
 
-[UI Storyboard](https://www.figma.com/file/YyjoAJC5JUi4iXuGU2BEKp/Screen-Mockups?node-id=0%3A1)
+[UI Storyboard](https://github.com/CMPUT301W22T10/QR-Rangers/files/8064051/Screen.Mockups.pdf)
 
-[CRC Cards](https://miro.com/app/board/uXjVOS2Y1dw=/?invite_link_id=583816767160)
+[CRC Cards](https://github.com/CMPUT301W22T10/QR-Rangers/files/8064050/CRC.Cards.pdf)
