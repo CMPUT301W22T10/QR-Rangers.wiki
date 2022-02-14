@@ -4,6 +4,6 @@ Welcome to the QR-Rangers wiki!
 
 [User Stories](https://github.com/CMPUT301W22T10/QR-Rangers/files/8064054/User.Stories.pdf)
 
-[UI Storyboard](https://github.com/CMPUT301W22T10/QR-Rangers/files/8064051/Screen.Mockups.pdf)
+[UI Storyboard](https://user-images.githubusercontent.com/57550053/153948076-61b1a42d-c473-4987-b8a0-58179a0d6b84.png)
 
-[CRC Cards](https://github.com/CMPUT301W22T10/QR-Rangers/files/8064050/CRC.Cards.pdf)
+[CRC Cards](https://user-images.githubusercontent.com/57550053/153948003-44a38bc9-5419-4d5c-b9ec-ca5989379344.jpg)
