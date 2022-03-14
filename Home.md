@@ -10,7 +10,7 @@ Welcome to the QR-Rangers wiki!
 
 **Project Part 3 Deliverables**
 
-[User Stories](https://github.com/CMPUT301W22T10/QR-Rangers/wiki/Project-Backlog)
+[User Stories](https://github.com/CMPUT301W22T10/QR-Rangers/wiki/Project-Backlog-Part-3)
 
 [UI Storyboard](https://user-images.githubusercontent.com/57550053/158259150-914d18fe-41d7-4935-a0eb-340d0e4158ef.png)
 
