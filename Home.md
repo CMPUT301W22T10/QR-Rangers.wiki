@@ -16,4 +16,4 @@ Welcome to the QR-Rangers wiki!
 
 [CRC Cards](https://user-images.githubusercontent.com/57550053/158256994-adaccae0-0aed-4f39-a02a-ea52780c531c.jpg)
 
-[UML Diagram]
+[UML Diagram](https://user-images.githubusercontent.com/57550053/158257385-c67758cd-5ab0-413f-abe2-eb83513fe031.png)
