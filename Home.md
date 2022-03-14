@@ -12,7 +12,7 @@ Welcome to the QR-Rangers wiki!
 
 [User Stories](https://github.com/CMPUT301W22T10/QR-Rangers/wiki/Project-Backlog)
 
-[UI Storyboard]
+[UI Storyboard](https://user-images.githubusercontent.com/57550053/158259150-914d18fe-41d7-4935-a0eb-340d0e4158ef.png)
 
 [CRC Cards](https://user-images.githubusercontent.com/57550053/158256994-adaccae0-0aed-4f39-a02a-ea52780c531c.jpg)
 
