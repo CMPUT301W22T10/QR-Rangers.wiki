@@ -1,5 +1,5 @@
-Week 1
-Weekly work
+**Week 1**
+
 Ronan
 QR Code Score algorithm (QRScore class) - Set up JUnit
 Added QR Score testing 
@@ -39,7 +39,7 @@ Alikay
 Research into QR Codes
 Will make QR Code Scanner + one other thing? (UI)
 
-Week 2
+**Week 2**
 
 Jawdat
 Started search
@@ -66,7 +66,7 @@ Results page, adding QR code to db
 Taking a picture
 Will work on Map api (if time remains)
 
-Week 3
+**Week 3**
 
 Shashank
 Stuff from PR done
@@ -109,7 +109,7 @@ Rebase to updated main
 Update UML 
 Add documentation
 
-Week 4
+**Week 4**
 
 Jawdat
 Added autofill to search activity and tests
