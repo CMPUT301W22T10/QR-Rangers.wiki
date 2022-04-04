@@ -45,6 +45,8 @@ Alikay:
 Research into QR Codes
 Will make QR Code Scanner + one other thing? (UI)
 
+***
+
 **Week 2**
 
 Jawdat:
@@ -77,6 +79,8 @@ QR Scanning
 Results page, adding QR code to db
 Taking a picture
 Will work on Map api (if time remains)
+
+***
 
 **Week 3**
 
@@ -126,6 +130,8 @@ Adamya:
 Rebase to updated main
 Update UML 
 Add documentation
+
+***
 
 **Week 4**
 
