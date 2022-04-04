@@ -1,4 +1,4 @@
-**Week 1**
+### **Week 1**
 
 Ronan:
 
@@ -47,7 +47,7 @@ Will make QR Code Scanner + one other thing? (UI)
 
 ***
 
-**Week 2**
+### **Week 2**
 
 Jawdat:
 
@@ -82,7 +82,7 @@ Will work on Map api (if time remains)
 
 ***
 
-**Week 3**
+### **Week 3**
 
 Shashank:
 
@@ -133,7 +133,7 @@ Add documentation
 
 ***
 
-**Week 4**
+### **Week 4**
 
 Jawdat:
 
