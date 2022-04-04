@@ -45,7 +45,7 @@ The map starts on your location (awesome)
 View on map takes you to map (button only appears if there is location)
 Working on:
 When you click on QRCode there is a fragment instead of an activity (+ other stuff)
-Nearby QRCodes for Pokemon Home!
+Nearby QRCodes for Home Activity.
 
 Shashank:
 
