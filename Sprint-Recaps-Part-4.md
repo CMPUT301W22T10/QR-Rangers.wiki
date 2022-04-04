@@ -105,17 +105,21 @@ Added App Logo to Hamburger
 Shashank:
 
 Mockup
+
 UML
 
 Adamya:
 
 QR Code uniqueness depends on location
+
 CRC Cards, UML
 
 Ryan:
 
 Helping With Ranks
+
 Testing
+
 CRC Cards
 
 Jawdat:
@@ -129,4 +133,5 @@ Altered the icons of the hamburger menu
 Ronan:
 
 Helping with ranks
+
 Testing and javadocs
