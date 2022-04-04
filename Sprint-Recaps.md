@@ -1,6 +1,6 @@
 **Week 1**
 
-*Ronan*:
+Ronan:
 
 QR Code Score algorithm (QRScore class) - Set up JUnit
 Added QR Score testing 
