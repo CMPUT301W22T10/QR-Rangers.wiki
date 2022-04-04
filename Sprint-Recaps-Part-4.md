@@ -1,3 +1,7 @@
+Check [here] for other weeks.
+
+**Week 5**
+
 Alikay
 Start mapping functionality
 Continuing working on map
@@ -23,6 +27,7 @@ Shashank
 Database refactor
 Will refactor QR Codes
 
+**Week 6**
 
 Alikay
 The map starts on your location (awesome)
@@ -64,3 +69,5 @@ Helped with rankings
 Edited profiles to match
 Working on:
 Checking the codes for missing javadocs, checking anything that’ll be missing for submission
+
+**Week 7**
