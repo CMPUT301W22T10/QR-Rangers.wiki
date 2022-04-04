@@ -93,9 +93,13 @@ Checking the codes for missing javadocs, checking anything that’ll be missing 
 Alikay:
 
 UML contributed to
+
 QR Code Activity made to work with refactor
+
 Map Activity fixed from refactor
+
 Fixed Home Activity Drawer layering issue that prevented touching nearby codes
+
 Added App Logo to Hamburger
 
 Shashank:
