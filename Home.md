@@ -19,5 +19,5 @@ Welcome to the QR-Rangers wiki!
 |[User Stories](https://github.com/CMPUT301W22T10/QR-Rangers/wiki/Project-Backlog-Part-4)|
 |[UI Storyboard](https://user-images.githubusercontent.com/57550053/161606380-ceb6f3b4-f759-4380-b515-47c1e5195cee.png)|
 |[CRC Cards](https://user-images.githubusercontent.com/57550053/161469255-55f54551-c4c1-4c09-9015-bb65003c99e3.jpg)|
-|[UML Diagram]|
+|[UML Diagram](https://user-images.githubusercontent.com/57550053/161635756-f24cd30b-b48e-4851-84de-99d896452215.png)|
 |[Sprint Recaps](https://github.com/CMPUT301W22T10/QR-Rangers/wiki/Sprint-Recaps-Part-4)|
