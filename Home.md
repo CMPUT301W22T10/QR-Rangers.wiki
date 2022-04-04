@@ -22,5 +22,7 @@ Welcome to the QR-Rangers wiki!
 
 **Project Part 4 Deliverables**
 
+[User Stories]
+
 [CRC Cards](https://user-images.githubusercontent.com/57550053/161469255-55f54551-c4c1-4c09-9015-bb65003c99e3.jpg)
 
