@@ -34,6 +34,9 @@ Shashank:
 Database refactor
 Will refactor QR Codes
 
+
+***
+
 **Week 6**
 
 Alikay:
@@ -83,4 +86,37 @@ Edited profiles to match
 Working on:
 Checking the codes for missing javadocs, checking anything that’ll be missing for submission
 
+***
+
 **Week 7**
+
+Alikay:
+
+UML
+QR Code Activity
+
+Shashank:
+
+Mockup
+UML
+
+Adamya:
+
+QR Code uniqueness depends on location
+CRC Cards, UML
+
+Ryan:
+
+Helping With Ranks
+Testing
+CRC Cards
+
+Jawdat:
+
+Helping with Ranks
+QR Info activity
+
+Ronan:
+
+Helping with ranks
+Testing and javadocs
