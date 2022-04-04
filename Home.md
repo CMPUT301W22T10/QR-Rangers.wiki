@@ -22,7 +22,7 @@ Welcome to the QR-Rangers wiki!
 
 **Project Part 4 Deliverables**
 
-[User Stories]
+[User Stories](https://github.com/CMPUT301W22T10/QR-Rangers/wiki/Project-Backlog-Part-4)
 
 [CRC Cards](https://user-images.githubusercontent.com/57550053/161469255-55f54551-c4c1-4c09-9015-bb65003c99e3.jpg)
 
