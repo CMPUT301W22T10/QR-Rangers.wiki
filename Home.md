@@ -26,3 +26,4 @@ Welcome to the QR-Rangers wiki!
 
 [CRC Cards](https://user-images.githubusercontent.com/57550053/161469255-55f54551-c4c1-4c09-9015-bb65003c99e3.jpg)
 
+[Sprint Recaps](https://github.com/CMPUT301W22T10/QR-Rangers/wiki/Sprint-Recaps-Part-4)
