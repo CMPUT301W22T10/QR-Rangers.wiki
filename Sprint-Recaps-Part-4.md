@@ -121,7 +121,10 @@ CRC Cards
 Jawdat:
 
 Helping with Ranks
+
 QR Info activity
+
+Altered the icons of the hamburger menu
 
 Ronan:
 
