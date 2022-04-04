@@ -19,3 +19,8 @@ Welcome to the QR-Rangers wiki!
 [UML Diagram](https://user-images.githubusercontent.com/57550053/158257385-c67758cd-5ab0-413f-abe2-eb83513fe031.png)
 
 [Sprint Recaps](https://github.com/CMPUT301W22T10/QR-Rangers/wiki/Sprint-Recaps)
+
+**Project Part 4 Deliverables**
+
+[CRC Cards](https://user-images.githubusercontent.com/57550053/161469255-55f54551-c4c1-4c09-9015-bb65003c99e3.jpg)
+
