@@ -1,6 +1,8 @@
 Check [here](https://github.com/CMPUT301W22T10/QR-Rangers/wiki/Sprint-Recaps) for other weeks.
 
-**Week 5**
+***
+
+### **Week 5**
 
 Alikay:
 
@@ -37,7 +39,7 @@ Will refactor QR Codes
 
 ***
 
-**Week 6**
+### **Week 6**
 
 Alikay:
 
@@ -88,7 +90,7 @@ Checking the codes for missing javadocs, checking anything that’ll be missing 
 
 ***
 
-**Week 7**
+### **Week 7**
 
 Alikay:
 
