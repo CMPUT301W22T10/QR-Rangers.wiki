@@ -21,3 +21,4 @@ Welcome to the QR-Rangers wiki!
 |[CRC Cards](https://user-images.githubusercontent.com/57550053/161469255-55f54551-c4c1-4c09-9015-bb65003c99e3.jpg)|
 |[UML Diagram](https://user-images.githubusercontent.com/57550053/161635756-f24cd30b-b48e-4851-84de-99d896452215.png)|
 |[Sprint Recaps](https://github.com/CMPUT301W22T10/QR-Rangers/wiki/Sprint-Recaps-Part-4)|
+|[Admin QR Code](https://user-images.githubusercontent.com/57550053/161636940-77271718-586a-4302-9e28-5465a6b36753.jpg)|
